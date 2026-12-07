@@ -4,6 +4,7 @@ panel_custom:
     sidebar_title: Space Cadets
     sidebar_icon: mdi:rocket-launch
     url_path: spacecadets
-    js_url: /local/spacecadets/panel.boot.20261122a.js?v=20261122a
+    js_url: /local/spacecadets/panel.boot.20261207b.js?v=20261207b
     embed_iframe: false
+    handle_safe_area: true
     require_admin: false
